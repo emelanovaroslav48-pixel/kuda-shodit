@@ -190,3 +190,26 @@ footer{min-height:78px;border-top:1px solid #e4e9e2;display:flex;align-items:cen
 .place-detail-actions .primary,.place-detail-actions .secondary{margin:0;min-height:42px}
 .place-detail-actions .secondary:disabled{opacity:.7;cursor:default}
 @media(max-width:700px){.card-actions{gap:4px}.details-btn{font-size:8px;padding:7px 1px}.card-actions .route-link{flex:0 0 auto;font-size:8px}.card-actions .add-route{margin-left:auto}.place-modal{padding:20px 17px}.place-modal .place-detail-image{height:190px}.place-modal h2{font-size:23px}.place-facts>div{grid-template-columns:76px minmax(0,1fr)}.place-detail-actions{flex-direction:column}.place-detail-actions>*{width:100%;justify-content:center}}
+
+
+/* Richer editorial place cards */
+.photo{height:218px;background:linear-gradient(145deg,#dcebe1,#f0eee2)}
+.photo>span{font-size:9px;padding:8px 11px;letter-spacing:.15px}
+.cardbody{padding:17px}
+.card h3{font-size:16px;line-height:1.32;margin:10px 0 7px}
+.card p{font-size:11px;line-height:1.7;min-height:54px;color:#77877d}
+.no-rating{font-size:9px!important;color:#a0aaa2!important;font-weight:600}
+.place-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;min-height:24px}
+.place-format-badge,.place-extra-badge{display:inline-flex;align-items:center;width:max-content;max-width:100%;border-radius:20px;padding:6px 9px;font-size:8px;font-weight:800;line-height:1.2}
+.place-format-badge{background:#eaf3ec;color:#39765a;border:1px solid #e0ede2}
+.place-extra-badge{background:#f5f1e8;color:#8a7049;border:1px solid #eee7d9;white-space:normal}
+.foot{margin-top:13px;padding-top:12px}
+.card-actions{padding-top:12px}
+.place-detail-section{margin:18px 0 4px;padding:14px 15px;border-radius:13px;background:#f4f8f3;border:1px solid #e8f0e7}
+.place-detail-section-title{font-size:9px;letter-spacing:1px;text-transform:uppercase;font-weight:800;color:#809386;margin-bottom:9px}
+.place-detail-section .place-format-badge{font-size:9px;padding:7px 11px}
+.place-facts{margin-top:14px}
+.place-modal .place-detail-description{font-size:12px!important;line-height:1.85!important;margin:10px 0 0}
+@media(max-width:980px){.photo{height:195px}}
+@media(max-width:700px){.photo{height:100%;min-height:205px}.cardbody{padding:13px}.card h3{font-size:13px;margin:7px 0 5px}.card p{font-size:9px;line-height:1.6;min-height:0;-webkit-line-clamp:4}.place-tags{margin-top:9px;gap:4px}.place-format-badge,.place-extra-badge{font-size:7px;padding:5px 7px}.foot{margin-top:9px;padding-top:8px}.no-rating{font-size:8px!important}.place-detail-section{margin-top:14px;padding:12px}.place-facts{margin-top:12px}}
+@media(max-width:380px){.photo{min-height:190px}.place-extra-badge{display:none}}
