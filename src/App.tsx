@@ -2,13 +2,6 @@ import {useEffect,useMemo,useState} from 'react';
 import {ArrowRight,Bookmark,ChevronDown,Compass,MapPin,Search,SlidersHorizontal,Sparkles,Star,X} from 'lucide-react';
 import {supabase} from './lib/supabase';
 type Place={id:string;name:string;category:string;description:string;address:string;price:string;rating:number;image:string;tag?:string};
-const demo:Place[]=[
-{id:'1',name:'Набережная Ижевского пруда',category:'Прогулки',description:'Просторная набережная, виды на воду и красивые закаты.',address:'Ижевск, набережная',price:'Бесплатно',rating:4.9,image:'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=85',tag:'Для прогулки'},
-{id:'2',name:'Летний сад им. Горького',category:'Природа',description:'Тихие аллеи и место для неспешного отдыха.',address:'Ижевск, ул. Милиционная',price:'Бесплатно',rating:4.8,image:'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900&q=85',tag:'На свежем воздухе'},
-{id:'3',name:'Музейная прогулка',category:'Культура',description:'История города, интересные экспозиции и новые впечатления.',address:'Ижевск, центр',price:'От 200 ₽',rating:4.7,image:'https://images.unsplash.com/photo-1565060169194-19fabf63012b?w=900&q=85',tag:'Познавательно'},
-{id:'4',name:'Кофейня в центре',category:'Еда',description:'Кофе, десерты и приятная пауза посреди дня.',address:'Ижевск, центр',price:'От 250 ₽',rating:4.8,image:'https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&q=85',tag:'Для себя'},
-{id:'5',name:'Верёвочный парк',category:'Активный отдых',description:'Маршруты на высоте и немного адреналина.',address:'Ижевск',price:'От 500 ₽',rating:4.6,image:'https://images.unsplash.com/photo-1522163182402-834f871fd851?w=900&q=85',tag:'Активно'},
-{id:'6',name:'Кинотеатр',category:'Развлечения',description:'Выбери фильм и устрой себе вечер.',address:'Ижевск',price:'От 300 ₽',rating:4.5,image:'https://images.unsplash.com/photo-1489599849927-2ee91ced4d9d?w=900&q=85',tag:'Вечером'}];
 const categories=['Все','Прогулки','Природа','Культура','Еда','Активный отдых','Развлечения'];
 export default function App(){
 const[places,setPlaces]=useState<Place[]>([]),[category,setCategory]=useState('Все'),[query,setQuery]=useState(''),[saved,setSaved]=useState<string[]>([]),[surprise,setSurprise]=useState<Place|null>(null),[city,setCity]=useState('Ижевск'),[budget,setBudget]=useState('Любой бюджет'),[showFilters,setShowFilters]=useState(false);
